@@ -8,9 +8,7 @@ https://youtu.be/002WHWy4GU8
 ## PlayerController:
 
 '''javascript
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+
 
 public class PlayerController : MonoBehaviour
 {
