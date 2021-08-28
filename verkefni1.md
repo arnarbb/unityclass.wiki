@@ -7,7 +7,7 @@ https://youtu.be/002WHWy4GU8
 
 ## PlayerController:
 
-'''c++
+'''javascript
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
