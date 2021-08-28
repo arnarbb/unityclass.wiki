@@ -7,7 +7,8 @@ https://youtu.be/002WHWy4GU8
 
 ## PlayerController:
 
-`using System.Collections;
+'''c++
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -35,4 +36,4 @@ public class PlayerController : MonoBehaviour
         transform.Rotate(Vector3.up, Time.deltaTime * turnSpeed * horizontalInput);
     }
 }
-`
+'''
