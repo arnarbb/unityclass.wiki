@@ -1,1 +1,1 @@
-### hæ
+### ætti að vera komið eftir 30 min
