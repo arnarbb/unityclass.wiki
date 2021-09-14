@@ -1,1 +1,5 @@
-### næstum komið...
+## um leikin:
+
+
+
+##  video of leik í spilun
