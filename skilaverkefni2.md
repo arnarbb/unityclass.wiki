@@ -6,7 +6,7 @@ leikurinn er með 2 mismunandi ervið borð. þu getur safnað gullum penningum 
 ### linkur: https://youtu.be/sKmyyTqlA0Y
 ***
 ## linkur á allan kóða í leiknum:
-### link:
+### link: https://github.com/arnarbb/unityclass/tree/main/verk2-code
 
 ***
 ### það er build af leiknum í þessu respository
