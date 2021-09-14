@@ -4,3 +4,5 @@ leikurinn er með 2 mismunandi ervið borð. þu getur safnað gullum penningum 
 ***
 ##  video of leik í spilun
 ### linkur: https://youtu.be/sKmyyTqlA0Y
+***
+## það er build af leiknum í þessu respository
