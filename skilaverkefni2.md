@@ -5,6 +5,10 @@ leikurinn er með 2 mismunandi ervið borð. þu getur safnað gullum penningum 
 ##  video of leik í spilun
 ### linkur: https://youtu.be/sKmyyTqlA0Y
 ***
+## linkur á allan kóða í leiknum:
+link:
+
+***
 ## það er build af leiknum í þessu respository
 
 ## webGL er líka í þessu repo undir möpuni verk2-webGL eða linknum her undir:
