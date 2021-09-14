@@ -9,7 +9,7 @@ leikurinn er með 2 mismunandi ervið borð. þu getur safnað gullum penningum 
 ### link:
 
 ***
-## það er build af leiknum í þessu respository
+### það er build af leiknum í þessu respository
 
-## webGL er líka í þessu repo undir möpuni verk2-webGL eða linknum her undir:
+### webGL er líka í þessu repo undir möpuni verk2-webGL eða linknum her undir:
 ### link: https://github.com/arnarbb/unityclass/tree/main/verk2-webGL
