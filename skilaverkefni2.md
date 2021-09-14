@@ -1,5 +1,5 @@
 ## um leikin:
-leikurinn er með 2 mismunandi ervið borð. þu getur safnað gullum penningum sem gefa þer stig en ef þu krækir þér óvart í svartan missuru stig. ef þú rekst á vegg þá tapparu og byrjar upp á nýtt. leikurinn er með byrjunr og enda "menu" sem leifir þer að byrja leikin og sýnir þer þegar þú vinnur
+leikurinn er með 2 mismunandi ervið borð. þu getur safnað gullum penningum sem gefa þer stig en ef þu krækir þér óvart í svartan missuru stig. ef þú rekst á vegg þá tapparu og byrjar upp á nýtt. leikurinn er með byrjunar og enda "menu" sem leifir þer að byrja leikin og sýnir þer þegar þú vinnur
 
 ***
 ##  video of leik í spilun
