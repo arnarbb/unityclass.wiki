@@ -13,6 +13,8 @@ maður byrtist í heimi með vötnum og skóum með byssu sem þú getur notað 
 ### link:
 ### þegar maður deir:
 ### link:
+### bara stutt sýning á vatninu í leiknum
+### link:
 ***
 
 ## build af leiknum
