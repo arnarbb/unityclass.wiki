@@ -8,14 +8,12 @@ maður byrtist í heimi með vötnum og skóum með byssu sem þú getur notað 
 ***
 ## video af leiknum
 ### byrjun:
-### link: 
+### link: [leikur3](https://youtu.be/QydoRsaLv6w)
 ### þegar maður vinnur:
-### link:
-### þegar maður deir:
-### link:
+### link: [leikur](https://youtu.be/IizzggBb-hY)
 ### bara stutt sýning á vatninu í leiknum
-### link:
+### link:[leikur](https://youtu.be/PrU6Lu4ta8Y)
 ***
 
 ## build af leiknum
-### link:
+### link:[build](https://github.com/arnarbb/unityclass/tree/main/verkefni3)
