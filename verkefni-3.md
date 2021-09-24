@@ -17,3 +17,6 @@ maður byrtist í heimi með vötnum og skóum með byssu sem þú getur notað 
 
 ## build af leiknum
 ### link:[build](https://github.com/arnarbb/unityclass/tree/main/verkefni3)
+
+## og svo allur kóði
+## link: [code](https://github.com/arnarbb/unityclass/tree/main/verk3code)
